@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vishaka Surana | Product Manager</title>
+<meta name="description" content="Product Manager across D2C commerce and interiors tech. Conversion funnels, experiments and 0-to-1 launches.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{--bg:#f8f2e4;--card:#fffaf0;--text:#111;--muted:#4d4942;--line:#ded4bd;--accent:#8a5300;--soft:#f0e4c6}
+:root[data-theme="dark"]{--bg:#0d0d0d;--card:#171717;--text:#fff;--muted:#c9c9c9;--line:#303030;--accent:#ffc45c;--soft:#262016}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--text);font:400 16px/1.65 'DM Sans',system-ui,sans-serif;transition:background .3s,color .3s;overflow-x:hidden}
+h1,h2,h3,.num{font-family:'Playfair Display',Georgia,serif;line-height:1.2}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{width:min(1120px,100% - 32px);margin-inline:auto}
+
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font:700 1.2rem 'Playfair Display',Georgia,serif}
+.logo span{color:var(--accent)}
+.right{display:flex;align-items:center;gap:10px}
+.links{display:flex;gap:26px;list-style:none;margin-right:12px;font-weight:500}
+.links a:hover{color:var(--accent)}
+.icon-btn{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--text);cursor:pointer;font-size:1rem;transition:transform .2s}
+.icon-btn:hover{transform:scale(1.1)}
+#menu{display:none}
+
+.hero{display:grid;grid-template-columns:1.5fr 1fr;gap:48px;align-items:center;padding:80px 0 56px}
+.pill{display:inline-flex;gap:8px;align-items:center;background:var(--soft);padding:6px 14px;border-radius:99px;font-size:.85rem;font-weight:600;margin-bottom:22px}
+h1{font-size:clamp(2.1rem,5.2vw,3.7rem);margin-bottom:20px}
+h1 em{color:var(--accent);font-style:normal}
+.lead{color:var(--muted);font-size:1.08rem;max-width:58ch;margin-bottom:28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:12px 22px;border-radius:99px;border:2px solid var(--text);font-weight:600;transition:transform .2s,box-shadow .2s}
+.btn.solid{background:var(--text);color:var(--bg)}
+.btn:hover{transform:translateY(-2px) scale(1.04);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-4px) scale(1.015);box-shadow:0 16px 36px rgba(0,0,0,.12);border-color:var(--accent)}
+.profile{text-align:center}
+.avatar{width:110px;height:110px;border-radius:50%;margin:0 auto 16px;display:grid;place-items:center;background:var(--text);color:var(--bg);font:700 2.2rem 'Playfair Display',Georgia,serif}
+.profile p{color:var(--muted);font-size:.93rem}
+.profile .tags{justify-content:center}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.num{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:700;color:var(--accent);display:block}
+.stats small{color:var(--muted);font-size:.9rem;display:block;line-height:1.45}
+
+section{padding:72px 0 0}
+.head{margin-bottom:30px}
+.head b{color:var(--accent);font-size:.85rem;letter-spacing:.14em;text-transform:uppercase}
+h2{font-size:clamp(1.7rem,3.5vw,2.4rem)}
+h3{font-size:1.2rem;margin-bottom:6px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(3,1fr)}
+.grid p,.card li{color:var(--muted)}
+.grid .num{margin-bottom:8px}
+.where{font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px}
+details{margin-top:14px}
+summary{cursor:pointer}
+details p{margin-top:8px;font-size:.93rem}
+details strong{color:var(--text)}
+
+.timeline{display:grid;gap:18px}
+.job{display:grid;grid-template-columns:240px 1fr;gap:24px}
+.job .date{font-size:.9rem;color:var(--muted)}
+.job ul{padding-left:18px}
+.job li{margin-bottom:6px}
+.icon{font-size:1.5rem;color:var(--accent);margin-bottom:12px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin-top:14px}
+.tags li{background:var(--soft);color:var(--text);border-radius:99px;padding:5px 12px;font-size:.83rem;transition:transform .2s}
+.tags li:hover{transform:scale(1.08)}
+.more{display:inline-block;margin-top:14px;font-weight:600;color:var(--accent)}
+.two{grid-template-columns:repeat(2,1fr)}
+
+.contact{text-align:center;padding:48px 24px}
+.contact p{color:var(--muted);margin:10px auto 24px;max-width:52ch}
+.contact .btns{justify-content:center}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:36px 0}
+
+.js .reveal{opacity:0;translate:0 24px}
+.js .reveal.show{opacity:1;translate:0 0;transition:opacity .6s,translate .6s,transform .25s,box-shadow .25s,border-color .25s}
+[hidden]{display:none!important}
+summary,details .more{font-size:10px;font-weight:400;text-transform:uppercase;text-decoration:underline;text-underline-offset:3px}
+summary{list-style:none;width:fit-content;padding:6px 0}
+summary::-webkit-details-marker{display:none}
+summary i{display:inline-block;margin-left:4px;transition:transform .2s}
+details[open]>summary i{transform:rotate(180deg)}
+.arranging .movable{outline:2px dashed var(--accent);outline-offset:4px;cursor:grab}
+.editing [contenteditable]{outline:1px dotted var(--accent);outline-offset:2px;cursor:text}
+.editing section.movable{border-radius:8px;margin-top:20px}
+.dragging{opacity:.4}
+.arr{flex-wrap:wrap;display:flex;gap:6px;align-items:center;margin-top:12px;font-size:.8rem;font-weight:600}
+.arr button,.bar button{font:600 .85rem 'DM Sans',system-ui,sans-serif;border:1px solid var(--text);background:var(--card);color:var(--text);border-radius:99px;padding:6px 12px;cursor:pointer}
+.bar{position:fixed;z-index:30;left:50%;bottom:16px;translate:-50% 0;width:max-content;max-width:calc(100% - 24px);display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;background:var(--card);border:2px solid var(--text);border-radius:20px;padding:10px 16px;font-size:.85rem}
+.editing footer{padding-bottom:120px}
+button.btn{font:600 1rem 'DM Sans',system-ui,sans-serif;cursor:pointer;color:var(--text);background:transparent}
+button.btn.solid{background:var(--text);color:var(--bg)}
+.dots{padding-left:18px}
+.dots li{margin-bottom:6px}
+.dots strong{color:var(--text)}
+#thinking>section:not(:first-child){padding-top:12px;margin-bottom:28px}
+#thinking .head{margin-bottom:18px}
+.next{justify-content:center;margin-top:32px}
+.js .page{display:none}
+.js .page.active{display:block}
+.page>section:first-child{padding-top:48px}
+.links a[aria-current]{color:var(--accent);text-decoration:underline;text-underline-offset:6px}
+.grid{align-items:start}
+.contact .btn{overflow-wrap:anywhere}
+
+@media(max-width:960px){
+  .hero{grid-template-columns:1fr;padding-top:52px}
+  .stats,.grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:760px){
+  #menu{display:inline-block}
+  .links{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;gap:0;margin:0;background:var(--card);border-bottom:1px solid var(--line)}
+  .links.open{display:flex}
+  .links a{display:block;padding:14px 20px}
+  .job{grid-template-columns:1fr;gap:10px}
+}
+@media(max-width:600px){
+  .grid,.two{grid-template-columns:1fr}
+  .stats{gap:10px}
+  .stats .card{padding:16px}
+  section{padding-top:52px}
+  .btn{width:100%;justify-content:center}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+}
+/* Centred layout */
+nav{justify-content:center}
+.hero{grid-template-columns:1fr;justify-items:center;text-align:center;gap:40px}
+.hero h1{max-width:18ch;margin-inline:auto}
+.hero .lead{margin-inline:auto}
+.hero .btns{justify-content:center}
+.hero .profile{width:min(520px,100%)}
+.stroke{border:0;border-top:2px solid var(--text);width:min(520px,100%);margin:0 auto 28px}
+.page .head,.intro{text-align:center;margin-inline:auto}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="wrap" aria-label="Main">
+    <div class="right">
+      <ul class="links" id="links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#thinking">Thinking</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#writing">Writing</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="icon-btn" id="theme" aria-label="Switch colour theme"><i class="fa-solid fa-moon"></i></button>
+      <button class="icon-btn" id="menu" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </nav>
+</header>
+
+<main class="wrap">
+  <div class="page" id="home">
+  <div class="hero">
+    <div>
+      <h1>I find where users drop off, then <em>help them move forward.</em></h1>
+      <p class="lead">Hi, I’m Vishaka Surana, an Aspiring Product Manager with 5+ years of experience across interiors tech and D2C commerce, focused on customer experience, product development, and growth.</p>
+      <hr class="stroke">
+      <div class="btns">
+        <button type="button" class="btn solid" id="seeImpact"><i class="fa-solid fa-chart-line"></i> Impact I created</button>
+        <a class="btn" href="#contact"><i class="fa-solid fa-paper-plane"></i> I welcome the opportunity to converse</a>
+        <a class="btn" data-link="resume" hidden><i class="fa-solid fa-file-arrow-down"></i> Resume</a>
+      </div>
+    </div>
+    <aside class="card profile">
+      <div class="avatar" aria-hidden="true">VS</div>
+      <h3>Vishaka Surana</h3>
+      <p>Associate Product Manager | 0-to-1 D2C &amp; Home Interiors | Built the internal CRM on Lovable</p>
+      <ul class="tags">
+        <li>Design background</li>
+        <li>0-to-1 builder</li>
+      </ul>
+    </aside>
+  </div>
+
+  <section id="impact">
+    <div class="head"><b>01 · My impact</b><h2>Where I moved the numbers</h2></div>
+    <div class="grid two">
+      <article class="card reveal">
+        <h3>Savora Living</h3>
+        <p class="where">Associate PM · Jan 2026 – Present</p>
+        <ul class="dots"><li>Launched the brand <strong>0 to 1</strong> and onboarded <strong>50+ SKUs</strong></li><li>Conversion phase: sitewide conversion <strong>1.6% → 2.3%</strong></li></ul>
+        <details><summary>Read more details <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></summary><ul class="dots"><li>Took the D2C luxury brand’s SKUs from research and sampling to launch.</li><li>Lifted CSAT from 3.9 to 4.6 with a voice-of-customer loop.</li><li>Led digital expansion across 4 premium commerce channels.</li><li>Cut assortment decisions to 3 days with a SKU and CRM performance framework and launch PRDs.</li><li>Deprioritised 2 features and redirected spend to the top 3 SKUs, which drive 38% of GMV.</li></ul></details>
+      </article>
+      <article class="card reveal">
+        <h3>HomeLane</h3>
+        <p class="where">Design Relationship Manager, Product &amp; CX · 2021 – 2024</p>
+        <ul class="dots"><li>Funnel conversion <strong>+23%</strong>, NPS <strong>5 → 9</strong></li><li><strong>₹80–90L</strong> contributed to revenue growth</li></ul>
+        <details><summary>Read more details <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></summary><ul class="dots"><li>Simplified onboarding after identifying cognitive overload in requirement capture.</li><li>Diagnosed CRM workflow gaps across sales, design and delivery.</li><li>Insight reports drove 3 process changes, lifting conversions 20% and referrals 5%.</li><li>Ranked 100% NPS scorer company-wide.</li></ul></details>
+      </article>
+    </div>
+    <div class="btns next"><a class="btn" href="#thinking"><i class="fa-solid fa-lightbulb"></i> Thinking I worked on</a></div>
+  </section>
+  </div>
+  <div class="page" id="thinking">
+  <section>
+    <div class="head"><b>02 · Projects</b><h2>Thinking I worked on</h2></div>
+  </section>
+<section>
+    <div class="head"><h3>Builds and shipped work</h3></div>
+    <div class="grid">
+      <article class="card reveal">
+        <div class="icon"><i class="fa-solid fa-users-gear"></i></div>
+        <p class="where">0-to-1 build · 2026</p>
+        <h3>Savora CRM</h3>
+        <p>An internal CRM built on Lovable without engineering support.</p>
+        <details><summary>Read more details <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></summary><p><strong>Testing:</strong> Structured UAT across sales, catalogue and fulfilment.</p><p><strong>Status:</strong> Live in UAT with 3 teams; feedback became a 12-item backlog.</p></details>
+        <a class="more" data-link="crm" hidden>View app <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+      <article class="card reveal">
+        <div class="icon"><i class="fa-solid fa-heart-pulse"></i></div>
+        <h3>Health Tracker App</h3>
+        <p>An MVP shipped to real users.</p>
+        <details><summary>Read more details <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></summary><p><strong>Reach:</strong> 150+ users.</p><p><strong>Result:</strong> Week-2 retention lifted to 34%.</p></details>
+      </article>
+      <article class="card reveal">
+        <div class="icon"><i class="fa-solid fa-leaf"></i></div>
+        <h3>Zomato Sustainability</h3>
+        <p>Helping more people notice a feature.</p>
+        <details><summary>Read more details <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></summary><p><strong>Diagnosis:</strong> Low feature awareness.</p><p><strong>Design:</strong> Contextual nudges.</p></details>
+      </article>
+    </div>
+  </section>
+  <section>
+    <div class="head"><h3>Case studies and teardowns</h3></div>
+    <div class="grid two">
+      <article class="card reveal">
+        <div class="icon"><i class="fa-solid fa-chart-line"></i></div>
+        <p class="where">Product requirements document</p>
+        <h3>An education directory on Zerodha Kite</h3>
+        <p>Helping new investors learn before they risk real money.</p>
+        <details><summary>Read more details <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></summary><p><strong>Problem:</strong> Students and busy professionals want to invest but lack the knowledge to do it confidently.</p><p><strong>Proposed solution:</strong> An e-guide, video learning and a five-day dummy market for practice.</p><p><strong>North Star:</strong> Users who participate for five consecutive days.</p><p><a class="more" href="https://assets.nextleap.app/submissions/PRD-Zerodha1-52815c28-3de3-41aa-a7cd-26d56cbb3609.pdf" target="_blank" rel="noopener">Open full document <i class="fa-solid fa-arrow-right"></i></a></p></details>
+      </article>
+      <article class="card reveal">
+        <div class="icon"><i class="fa-solid fa-paw"></i></div>
+        <p class="where">Case study</p>
+        <h3>Woofly: more doorstep grooming bookings</h3>
+        <p>Tackling low bookings for a pet grooming app.</p>
+        <details><summary>Read more details <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></summary><p><strong>Problem:</strong> Likely barriers included unclear service time, limited contact with groomers and trust gaps.</p><p><strong>Proposed solution:</strong> AI-assisted chat with groomers, and Doctor Pet for product suggestions from a pet photo.</p><p><strong>North Star:</strong> Share of orders completed under Doctor Pet.</p><p><a class="more" href="https://assets.nextleap.app/submissions/CaseStudy-51dd7595-4b43-40cb-968d-b33400f1a80e.pdf" target="_blank" rel="noopener">Open full document <i class="fa-solid fa-arrow-right"></i></a></p></details>
+      </article>
+      <article class="card reveal">
+        <div class="icon"><i class="fa-solid fa-map-location-dot"></i></div>
+        <p class="where">Product teardown</p>
+        <h3>Google Maps Immersive View Routes</h3>
+        <p>How a 3D route preview helps travellers plan with confidence.</p>
+        <details><summary>Read more details <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></summary><p><strong>User need:</strong> Unfamiliar routes, weather and access to emergency places make trips stressful.</p><p><strong>What I studied:</strong> The user journey, the business model and the 3D preview with weather and traffic.</p><p><strong>Future ideas:</strong> Fuel and food alerts, and support for multiple stops.</p><p><a class="more" href="https://assets.nextleap.app/submissions/GoogleMapImmerseViewRoutes-57233b32-6105-4e42-8944-60a1d2921c2c.pdf" target="_blank" rel="noopener">Open full document <i class="fa-solid fa-arrow-right"></i></a></p></details>
+      </article>
+      <article class="card reveal">
+        <div class="icon"><i class="fa-solid fa-route"></i></div>
+        <p class="where">Onboarding teardown</p>
+        <h3>Onboarding on Immersive View</h3>
+        <p>Finding the gaps in the route preview experience.</p>
+        <details><summary>Read more details <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></summary><p><strong>Gaps:</strong> Limited offline use, thin place details, missing real-time signals and privacy concerns.</p><p><strong>Proposed solution:</strong> Offline downloads, richer places, weather-aware routes and clearer privacy controls.</p><p><strong>Metrics to track:</strong> Ride completion, 3D engagement, repeat usage and drop-off.</p><p><a class="more" href="https://assets.nextleap.app/submissions/Google-Teardown-b5fe63c3-7b72-4d23-a05f-9f6ea0118442.pdf" target="_blank" rel="noopener">Open full document <i class="fa-solid fa-arrow-right"></i></a></p></details>
+      </article>
+    </div>
+  </section>
+  </div>
+  <div class="page" id="experience">
+<section >
+    <div class="head"><b>Experience</b><h2>Where I've made a difference</h2></div>
+    <div class="timeline">
+      <article class="card job reveal">
+        <div><h3>Savora Living</h3><p class="date">Jan 2026 – Present</p></div>
+        <div>
+          <h3>Associate Product Manager</h3>
+          <ul>
+            <li>Built the SKU and CRM performance framework and launch PRDs, cutting assortment decisions to 3 days.</li>
+            <li>Set up a voice-of-customer loop across reviews, social and post-purchase, lifting CSAT from 3.9 to 4.6.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="card job reveal">
+        <div><h3>HomeLane</h3><p class="date">Nov 2021 – Nov 2024<br>Bengaluru</p></div>
+        <div>
+          <h3>Design Relationship Manager, Product &amp; CX</h3>
+          <ul>
+            <li>Contributed ₹80–90L in revenue growth by diagnosing CRM workflow gaps across sales, design and delivery.</li>
+            <li>Drove NPS from 5 to 9 across managed accounts through data-backed handover and post-installation fixes.</li>
+            <li>Built recurring insight reports that drove 3 process changes, lifting conversions 20% and referrals 5%.</li>
+            <li>Ranked 100% NPS scorer company-wide; hit design production milestones of ₹1Cr and ₹1.5Cr.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section >
+    <div class="head"><b>Toolkit</b><h2>Skills I bring</h2></div>
+    <div class="grid two">
+      <div class="card reveal"><div class="icon"><i class="fa-solid fa-compass"></i></div><h3>Product</h3>
+        <ul class="tags"><li>Funnel &amp; growth ownership</li><li>PRDs</li><li>User stories</li><li>Acceptance criteria</li><li>Backlog prioritisation</li><li>Launches &amp; optimisation</li><li>GTM</li></ul></div>
+      <div class="card reveal"><div class="icon"><i class="fa-solid fa-pen-ruler"></i></div><h3>UI/UX</h3>
+        <ul class="tags"><li>User interviews</li><li>Usability testing</li><li>Journey mapping</li><li>Wireframing</li><li>Clickable prototypes</li><li>UX/UI principles</li></ul></div>
+      <div class="card reveal"><div class="icon"><i class="fa-solid fa-chart-pie"></i></div><h3>Analytics</h3>
+        <ul class="tags"><li>Funnel &amp; drop-off analysis</li><li>A/B testing</li><li>Conversion tracking</li><li>Cohort analysis</li><li>KPI tracking</li><li>NPS / CSAT</li></ul></div>
+      <div class="card reveal"><div class="icon"><i class="fa-solid fa-screwdriver-wrench"></i></div><h3>Tools</h3>
+        <ul class="tags"><li>Claude</li><li>Lovable</li><li>ChatGPT</li><li>Gemini</li><li>Excel / Sheets</li><li>Figma</li><li>Miro</li><li>Whimsical</li><li>Agile / Scrum</li></ul></div>
+    </div>
+  </section>
+  <section >
+    <div class="head"><b>Learning</b><h2>Always growing</h2></div>
+    <div class="grid">
+      <div class="card reveal"><div class="icon"><i class="fa-solid fa-trophy"></i></div><h3>NextLeap PM Fellowship</h3><p>Mar – Jul 2025</p></div>
+      <div class="card reveal"><div class="icon"><i class="fa-solid fa-certificate"></i></div><h3>IBM AI Product Management</h3><p>Professional Certificate<br>2026</p></div>
+      <div class="card reveal"><div class="icon"><i class="fa-solid fa-graduation-cap"></i></div><h3>Calcutta University</h3><p>Diploma in Interior Design, 2017 – 2019<br>Bachelor of Commerce, 2012 – 2015</p></div>
+    </div>
+  </section>
+  </div>
+  <div class="page" id="writing">
+  <section>
+    <div class="head"><b>Writing</b><h2>My approach</h2></div>
+    <div class="grid two">
+      <article class="card reveal"><div class="icon"><i class="fa-solid fa-magnifying-glass"></i></div><h3>Find the friction</h3><p>I start with where people get stuck. Funnel and drop-off data show me where to look; interviews and feedback help me understand why.</p></article>
+      <article class="card reveal"><div class="icon"><i class="fa-solid fa-scale-balanced"></i></div><h3>Choose what matters</h3><p>Not every idea deserves a build. At Savora, I deprioritised 2 features after early sell-through data and moved spend to the top 3 SKUs.</p></article>
+      <article class="card reveal"><div class="icon"><i class="fa-solid fa-flask"></i></div><h3>Build small and test</h3><p>I like putting something real in front of users. For Savora CRM, I built on Lovable and ran structured UAT with three teams.</p></article>
+      <article class="card reveal"><div class="icon"><i class="fa-solid fa-rotate"></i></div><h3>Listen and improve</h3><p>A launch is the start of learning. At Savora, a voice-of-customer loop helped lift CSAT from 3.9 to 4.6.</p></article>
+    </div>
+  </section>
+  <section>
+    <div class="head"><b>What next</b><h2>Where I'm heading</h2></div>
+    <div class="grid">
+      <article class="card reveal"><div class="icon"><i class="fa-solid fa-wallet"></i></div><h3>Learning fintech</h3><p>I want to understand how people build trust with money products, and where they hesitate.</p></article>
+      <article class="card reveal"><div class="icon"><i class="fa-solid fa-vial"></i></div><h3>Sharper experiments</h3><p>I want to get better at forming a clear hypothesis, picking one success metric and knowing when to stop.</p></article>
+      <article class="card reveal"><div class="icon"><i class="fa-solid fa-robot"></i></div><h3>Building with AI</h3><p>I want to keep using AI tools to move from a problem to a working prototype, then test it with users.</p></article>
+    </div>
+  </section>
+  </div>
+  <div class="page" id="contact">
+<section >
+    <div class="card contact reveal">
+      <h2>Let's build something users love</h2>
+      <p>If you have a funnel that needs attention, I'd love to hear about it.</p>
+      <div class="btns">
+        <a class="btn solid" href="mailto:vishak2304@gmail.com"><i class="fa-solid fa-envelope"></i> vishak2304@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/vishaka-surana" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+        <a class="btn" href="https://nextleap.app/portfolio/vishaka-surana" target="_blank" rel="noopener"><i class="fa-solid fa-briefcase"></i> NextLeap profile</a>
+        <a class="btn" href="tel:+919073727969"><i class="fa-solid fa-phone"></i> +91 90737 27969</a>
+      </div>
+    </div>
+  </section>
+  </div>
+</main>
+
+<footer>© <span id="year">2026</span> Vishaka Surana<p>Time you have spent on this page: <strong id="timer">0 min 00 sec</strong></p></footer>
+
+<script>
+// VISITOR TRACKER: paste your Google Analytics 4 Measurement ID (starts with G-) between the quotes.
+// The reports are visible only inside your own Google account.
+const ANALYTICS_ID = "";
+if (ANALYTICS_ID && location.protocol.startsWith("http") && !new URLSearchParams(location.search).has("edit")) {
+  const tag = document.createElement("script");
+  tag.async = true;
+  tag.src = "https://www.googletagmanager.com/gtag/js?id=" + ANALYTICS_ID;
+  tag.dataset.tracker = "";
+  document.head.append(tag);
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { dataLayer.push(arguments); };
+  gtag("js", new Date());
+  gtag("config", ANALYTICS_ID);
+}
+
+// Paste your links between the quotes. A button stays hidden until its link is filled in.
+const LINKS = {
+  resume: "",
+  crm: ""
+};
+
+document.documentElement.classList.add("js");
+
+document.querySelectorAll("[data-link]").forEach(el => {
+  const url = LINKS[el.dataset.link];
+  if (url) { el.href = url; el.target = "_blank"; el.rel = "noopener"; el.hidden = false; }
+});
+
+// Theme: cream with black text, or black with white text
+const root = document.documentElement;
+const themeBtn = document.getElementById("theme");
+function setTheme(t) {
+  root.dataset.theme = t;
+  themeBtn.innerHTML = `<i class="fa-solid fa-${t === "dark" ? "sun" : "moon"}"></i>`;
+}
+let saved = null;
+try { saved = localStorage.getItem("theme"); } catch (e) {}
+setTheme(saved || "light");
+themeBtn.addEventListener("click", () => {
+  const next = root.dataset.theme === "dark" ? "light" : "dark";
+  setTheme(next);
+  try { localStorage.setItem("theme", next); } catch (e) {}
+});
+
+// Mobile menu
+const menu = document.getElementById("menu");
+const links = document.getElementById("links");
+function toggleMenu(open) {
+  links.classList.toggle("open", open);
+  menu.setAttribute("aria-expanded", open);
+  menu.innerHTML = `<i class="fa-solid fa-${open ? "xmark" : "bars"}"></i>`;
+}
+menu.addEventListener("click", () => toggleMenu(!links.classList.contains("open")));
+links.addEventListener("click", e => { if (e.target.closest("a")) toggleMenu(false); });
+
+// Four pages, switched by the address after "#"
+const pages = document.querySelectorAll(".page");
+function showPage() {
+  const id = location.hash.slice(1);
+  const current = [...pages].find(p => p.id === id) || pages[0];
+  pages.forEach(p => p.classList.toggle("active", p === current));
+  links.querySelectorAll("a").forEach(a => {
+    if (a.hash === "#" + current.id) a.setAttribute("aria-current", "page");
+    else a.removeAttribute("aria-current");
+  });
+  window.scrollTo({ top: 0, behavior: "instant" });
+}
+window.addEventListener("hashchange", showPage);
+showPage();
+
+document.getElementById("seeImpact").addEventListener("click", () =>
+  document.getElementById("impact").scrollIntoView());
+
+// Owner mode (write, edit, arrange): add ?edit to the end of the page address
+if (new URLSearchParams(location.search).has("edit")) startArranging();
+
+function startArranging() {
+  root.classList.add("editing");
+  let dragged = null;
+  let writing = true; // true: edit text, false: arrange
+  let dirty = false;
+
+  const TEXT = "main h1, main h2, main h3, main p, main li, main small";
+  function setWriting(on) {
+    writing = on;
+    document.querySelectorAll(TEXT).forEach(el => {
+      // skip anything holding a link or other blocks, so they can't be deleted by accident
+      if (el.closest(".arr") || el.querySelector("a, p, ul")) return;
+      if (on) el.setAttribute("contenteditable", "true");
+      else el.removeAttribute("contenteditable");
+    });
+    document.querySelectorAll(".movable").forEach(el => el.draggable = !on);
+    root.classList.toggle("arranging", !on);
+  }
+
+  function addControls(item) {
+    const isSection = item.tagName === "SECTION";
+    item.classList.add("movable");
+    const controls = document.createElement("div");
+    controls.className = "arr";
+    controls.innerHTML = `<span>${isSection ? "Section" : "Card"}</span><button type="button" data-move="-1">&larr; Earlier</button><button type="button" data-move="1">Later &rarr;</button>` +
+      (!isSection && item.closest("#writing") ? `<button type="button" data-delete>Delete</button>` : "");
+    item.append(controls);
+    controls.addEventListener("click", e => {
+      if (e.target.hasAttribute("data-delete")) {
+        if (confirm("Delete this note?")) { item.remove(); dirty = true; }
+        return;
+      }
+      const step = Number(e.target.dataset.move);
+      if (!step) return;
+      const other = step < 0 ? item.previousElementSibling : item.nextElementSibling;
+      if (!other || !other.classList.contains("movable")) return;
+      step < 0 ? other.before(item) : other.after(item);
+      dirty = true;
+    });
+
+    item.addEventListener("dragstart", e => {
+      if (writing) return;
+      e.stopPropagation();
+      dragged = item;
+      item.classList.add("dragging");
+      e.dataTransfer.setData("text/plain", "");
+    });
+    item.addEventListener("dragend", () => { item.classList.remove("dragging"); dragged = null; });
+    item.addEventListener("dragover", e => {
+      if (dragged && dragged.parentNode === item.parentNode) e.preventDefault();
+    });
+    item.addEventListener("drop", e => {
+      if (!dragged || dragged === item || dragged.parentNode !== item.parentNode) return;
+      e.preventDefault();
+      e.stopPropagation();
+      const forward = dragged.compareDocumentPosition(item) & Node.DOCUMENT_POSITION_FOLLOWING;
+      forward ? item.after(dragged) : item.before(dragged);
+      dirty = true;
+    });
+  }
+
+  [
+    ...[...document.querySelectorAll(".grid, .timeline")].map(g => [...g.children]),
+    ...[...pages].map(p => [...p.querySelectorAll(":scope > section")].filter(x => x.querySelector(".card")))
+  ].forEach(group => group.forEach(item => {
+    if (group.length > 1 || item.closest("#writing")) addControls(item);
+  }));
+
+  const bar = document.createElement("div");
+  bar.className = "bar";
+  bar.innerHTML = `<span>Owner mode</span><button type="button" data-act="mode">Switch to arrange</button><button type="button" data-act="note">+ New note</button><button type="button" data-act="save">Save changes</button>`;
+  document.body.append(bar);
+  bar.addEventListener("click", e => {
+    const act = e.target.dataset.act;
+    if (act === "mode") {
+      setWriting(!writing);
+      e.target.textContent = writing ? "Switch to arrange" : "Switch to writing";
+    }
+    if (act === "note") {
+      location.hash = "writing";
+      const grid = document.querySelector("#writing .grid");
+      const note = document.createElement("article");
+      note.className = "card reveal show";
+      note.innerHTML = `<div class="icon"><i class="fa-solid fa-pen"></i></div><h3>New heading</h3><p>Write your note here.</p>`;
+      grid.prepend(note);
+      addControls(note);
+      setWriting(writing);
+      dirty = true;
+      setTimeout(() => note.scrollIntoView({ block: "center" }), 50);
+    }
+    if (act === "save") { saveLayout(); dirty = false; }
+  });
+
+  document.querySelector("main").addEventListener("input", () => { dirty = true; });
+  window.addEventListener("beforeunload", e => { if (dirty) e.preventDefault(); });
+  document.querySelectorAll("details").forEach(d => d.open = true);
+  setWriting(true);
+}
+
+// Downloads a copy of the page in the new order, without the editing controls
+function saveLayout() {
+  const copy = root.cloneNode(true);
+  copy.querySelectorAll(".arr, .bar, [data-tracker]").forEach(el => el.remove());
+  ["draggable", "contenteditable", "open"].forEach(n =>
+    copy.querySelectorAll("[" + n + "]").forEach(el => el.removeAttribute(n)));
+  ["movable", "dragging", "active", "show", "open"].forEach(c =>
+    copy.querySelectorAll("." + c).forEach(el => el.classList.remove(c)));
+  copy.querySelectorAll("[aria-current]").forEach(el => el.removeAttribute("aria-current"));
+  copy.classList.remove("js", "editing", "arranging");
+  copy.dataset.theme = "light";
+  copy.querySelector("#timer").textContent = "0 min 00 sec";
+  const file = new Blob(["<!DOCTYPE html>\n" + copy.outerHTML], { type: "text/html" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(file);
+  a.download = "index.html";
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+
+// Time on page: counts only while this tab is on screen
+let seconds = 0;
+setInterval(() => {
+  if (document.hidden) return;
+  seconds++;
+  document.getElementById("timer").textContent =
+    `${Math.floor(seconds / 60)} min ${String(seconds % 60).padStart(2, "0")} sec`;
+}, 1000);
+
+// Fade in on scroll
+const items = document.querySelectorAll(".reveal");
+if ("IntersectionObserver" in window) {
+  const io = new IntersectionObserver(entries => entries.forEach(en => {
+    if (en.isIntersecting) { en.target.classList.add("show"); io.unobserve(en.target); }
+  }), { threshold: 0.1 });
+  items.forEach(el => io.observe(el));
+} else {
+  items.forEach(el => el.classList.add("show"));
+}
+
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
