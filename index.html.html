@@ -6,7 +6,7 @@
 <title>Vishaka Surana | Product Manager</title>
 <meta name="description" content="Product Manager across D2C commerce and interiors tech. Conversion funnels, experiments and 0-to-1 launches.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 <style>
 :root{--bg:#f8f2e4;--card:#fffaf0;--text:#111;--muted:#4d4942;--line:#ded4bd;--accent:#8a5300;--soft:#f0e4c6}
@@ -146,6 +146,62 @@ nav{justify-content:center}
 .page .head,.intro{text-align:center;margin-inline:auto}
 .profile .tags{margin:8px 0 14px}
 .profile .tags li{border:1px solid var(--accent)}
+/* Segment ticker, workspace, skills, tools */
+.ticker{margin-top:8px;border-block:1px solid var(--line);overflow:hidden;padding:12px 0 14px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.ticker .cap{text-align:center;font-size:.75rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.ticker .track{display:flex;width:max-content;animation:run 30s linear infinite}
+.ticker:hover .track{animation-play-state:paused}
+.ticker ul{display:flex;list-style:none;flex-shrink:0}
+.ticker li{display:flex;align-items:center;gap:24px;padding-left:24px;white-space:nowrap;font:600 clamp(1.05rem,2.4vw,1.4rem) 'Playfair Display',Georgia,serif;transition:transform .2s,color .2s}
+.ticker li::after{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.ticker li:hover{transform:scale(1.1);color:var(--accent)}
+@keyframes run{to{transform:translateX(-50%)}}
+.sub{font:500 .85rem 'DM Sans',system-ui,sans-serif;color:var(--muted)}
+.seg{margin:4px 0 12px}
+.seg li{border:1px solid var(--accent)}
+.skills{list-style:none;column-count:2;column-gap:56px}
+.skills li{break-inside:avoid;position:relative;padding:16px 0;border-bottom:1px solid var(--line);font:italic 400 1.1rem 'Playfair Display',Georgia,serif;color:var(--muted);transition:padding .2s,color .2s}
+.skills li::before{content:"";position:absolute;left:0;top:50%;width:4px;height:28px;translate:0 -50%;border-radius:2px;background:var(--accent);opacity:0;transition:opacity .2s}
+.skills li:hover{padding-left:16px;color:var(--text)}
+.skills li:hover::before{opacity:1}
+.tgroup h3{font:600 .8rem 'DM Sans',system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-bottom:14px;margin-bottom:18px;border-bottom:1px solid var(--line)}
+.tiles{display:flex;flex-wrap:wrap;gap:14px}
+.tile{width:88px;text-align:center;font-size:.8rem;line-height:1.3;color:var(--muted)}
+.tile i{display:grid;place-items:center;width:88px;height:88px;margin-bottom:8px;border-radius:18px;background:var(--card);border:1px solid var(--line);font-size:2rem;color:var(--text);transition:transform .2s,box-shadow .2s,border-color .2s}
+.tile:hover i{transform:scale(1.1);box-shadow:0 10px 24px rgba(0,0,0,.18);border-color:var(--accent)}
+@media(max-width:700px){.skills{column-count:1}}
+@media(prefers-reduced-motion:reduce){.ticker .track{animation:none}.ticker{overflow-x:auto}.ticker ul[aria-hidden]{display:none}}
+.kpis{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 14px}
+.kpi{flex:1 1 96px;border:1px solid var(--line);border-radius:14px;padding:10px 12px;background:var(--bg);transition:transform .2s,border-color .2s}
+.kpi:hover{transform:scale(1.05);border-color:var(--accent)}
+.kpi .num{font-size:1.3rem}
+.kpi small{font-size:.78rem;line-height:1.35}
+/* Company tabs */
+.tabs{display:flex;gap:4px;overflow-x:auto}
+.tabs button{font:600 .82rem 'Playfair Display',Georgia,serif;letter-spacing:.08em;text-transform:uppercase;padding:14px 22px;border:1px solid var(--line);border-bottom:0;border-radius:14px 14px 0 0;background:var(--soft);color:var(--muted);cursor:pointer;white-space:nowrap;transition:transform .2s,color .2s}
+.tabs button:hover{color:var(--text);transform:translateY(-2px)}
+.tabs button[aria-selected="true"]{background:var(--card);color:var(--text);padding-top:18px;margin-bottom:-1px;position:relative;z-index:1}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:0 20px 20px 20px;padding:36px clamp(20px,5vw,56px) 24px;text-align:left}
+.phead{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;padding-bottom:28px;border-bottom:1px solid var(--line)}
+.phead h3{font-size:clamp(2rem,5vw,3rem);margin-bottom:6px}
+.role{font:italic 400 1.05rem 'Playfair Display',Georgia,serif;color:var(--accent)}
+.dates{color:var(--muted);font-size:.9rem;margin-top:2px}
+.logo-tile{flex:none;display:grid;place-items:center;width:88px;height:88px;border-radius:18px;background:#fff;color:#111;font:700 1.7rem 'Playfair Display',Georgia,serif;transition:transform .2s}
+.logo-tile:hover{transform:scale(1.08)}
+.pintro{font:italic 400 1rem 'Playfair Display',Georgia,serif;color:var(--muted);margin:24px 0 12px}
+.acc{margin:0;border-bottom:1px solid var(--line)}
+.acc summary{display:flex;align-items:center;gap:14px;width:100%;padding:18px 0;font:500 1.05rem 'DM Sans',system-ui,sans-serif;text-transform:none;text-decoration:none;color:var(--text);cursor:pointer;flex-wrap:wrap}
+.acc .at{flex:1 1 200px}
+.pill2{background:var(--soft);border-radius:99px;padding:6px 14px;font:700 .82rem 'Playfair Display',Georgia,serif;color:var(--accent);transition:transform .2s}
+.acc summary:hover .pill2{transform:scale(1.06)}
+.acc summary i{margin:0;color:var(--muted);font-size:.8rem}
+.acc[open] summary i{transform:rotate(180deg)}
+.acc p{margin:0 0 18px;font-size:.95rem;color:var(--muted);max-width:70ch}
+.nlist{counter-reset:n}
+.ncard{display:flex;gap:18px;align-items:flex-start}
+.ncard .num{font-size:2.4rem;line-height:1}
+.ncard p{margin-bottom:10px}
+@media(max-width:600px){.acc .at{flex-basis:100%}.acc summary{gap:10px}.acc summary i{margin-left:auto}.phead{flex-direction:row}.logo-tile{width:64px;height:64px;font-size:1.3rem}.tabs button{padding:12px 16px}}
 </style>
 </head>
 <body>
@@ -175,7 +231,7 @@ nav{justify-content:center}
       <hr class="stroke">
       <div class="btns">
         <button type="button" class="btn solid" id="seeImpact"><i class="fa-solid fa-chart-line"></i> Impact I created</button>
-        <a class="btn" href="#contact"><i class="fa-solid fa-paper-plane"></i> I welcome the opportunity to converse</a>
+        <a class="btn" href="#contact"><i class="fa-solid fa-paper-plane"></i> Let's connect &amp; converse</a>
         <a class="btn" data-link="resume" hidden><i class="fa-solid fa-file-arrow-down"></i> Resume</a>
       </div>
     </div>
@@ -191,21 +247,37 @@ nav{justify-content:center}
     </aside>
   </div>
 
+  <div class="ticker" role="region" aria-label="Customer segments I have worked in">
+    <p class="cap">Customer segments I have worked in</p>
+    <div class="track">
+      <ul><li>E-commerce</li><li>B2B</li><li>B2C</li><li>D2C</li><li>Manufacturing</li><li>Enterprise</li><li>Interior Tech</li><li>Luxury Tech</li></ul>
+      <ul aria-hidden="true"><li>E-commerce</li><li>B2B</li><li>B2C</li><li>D2C</li><li>Manufacturing</li><li>Enterprise</li><li>Interior Tech</li><li>Luxury Tech</li></ul>
+    </div>
+  </div>
+
   <section id="impact">
-    <div class="head"><b>01 · My impact</b><h2>Where I moved the numbers</h2></div>
-    <div class="grid two">
-      <article class="card reveal">
-        <h3>Savora Living</h3>
-        <p class="where">Associate PM · Jan 2026 – Present</p>
-        <ul class="dots"><li>Launched the brand <strong>0 to 1</strong> and onboarded <strong>50+ SKUs</strong></li><li>Conversion phase: sitewide conversion <strong>1.6% → 2.3%</strong></li></ul>
-        <details><summary>Read more details <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></summary><ul class="dots"><li>Took the D2C luxury brand’s SKUs from research and sampling to launch.</li><li>Lifted CSAT from 3.9 to 4.6 with a voice-of-customer loop.</li><li>Led digital expansion across 4 premium commerce channels.</li><li>Cut assortment decisions to 3 days with a SKU and CRM performance framework and launch PRDs.</li><li>Deprioritised 2 features and redirected spend to the top 3 SKUs, which drive 38% of GMV.</li></ul></details>
-      </article>
-      <article class="card reveal">
-        <h3>HomeLane</h3>
-        <p class="where">Design Relationship Manager, Product &amp; CX · 2021 – 2024</p>
-        <ul class="dots"><li>Funnel conversion <strong>+23%</strong>, NPS <strong>5 → 9</strong></li><li><strong>₹80–90L</strong> contributed to revenue growth</li></ul>
-        <details><summary>Read more details <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></summary><ul class="dots"><li>Simplified onboarding after identifying cognitive overload in requirement capture.</li><li>Diagnosed CRM workflow gaps across sales, design and delivery.</li><li>Insight reports drove 3 process changes, lifting conversions 20% and referrals 5%.</li><li>Ranked 100% NPS scorer company-wide.</li></ul></details>
-      </article>
+    <div class="head"><b>01 · Workspace</b><h2>Where I've worked</h2></div>
+        <div class="wk reveal">
+      <div class="tabs" role="tablist" aria-label="Companies">
+        <button type="button" role="tab" id="t-savora" aria-controls="p-savora" aria-selected="true">Savora Living</button>
+        <button type="button" role="tab" id="t-homelane" aria-controls="p-homelane" aria-selected="false" tabindex="-1">HomeLane</button>
+      </div>
+      <div class="panel" role="tabpanel" id="p-savora" aria-labelledby="t-savora">
+        <div class="phead">
+          <div><h3>Savora Living</h3><p class="role">Associate Product Manager · Luxury Tech</p><p class="dates">Jan 2026 — Present</p><ul class="tags seg"><li>D2C</li><li>Enterprise</li></ul></div>
+          <div class="logo-tile" aria-hidden="true">SL</div>
+        </div>
+        <p class="pintro">Luxury D2C, built from zero. I owned the launch, the conversion work and the customer feedback loop.</p>
+        <details class="acc" open><summary><span class="at">Sitewide Conversion Growth</span><span class="pill2">1.6% → 2.3%</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary><p>Drove sitewide conversion from 1.6% to 2.3% by leading digital expansion across 4 premium commerce channels.</p></details><details class="acc"><summary><span class="at">0-to-1 Brand Launch</span><span class="pill2">50+ SKUs</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary><p>Owned the 0-to-1 lifecycle of a luxury D2C brand, onboarding 50+ SKUs from research and sampling to launch.</p></details><details class="acc"><summary><span class="at">SKU &amp; CRM Performance Framework</span><span class="pill2">Decisions in 3 Days</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary><p>Built the SKU and CRM performance framework and launch PRDs, cutting assortment decisions to 3 days.</p></details><details class="acc"><summary><span class="at">Voice-of-Customer Loop</span><span class="pill2">CSAT 3.9 → 4.6</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary><p>Set up a voice-of-customer loop across reviews, social and post-purchase, lifting CSAT from 3.9 to 4.6.</p></details><details class="acc"><summary><span class="at">Feature Prioritisation</span><span class="pill2">38% of GMV</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary><p>Deprioritised 2 features after early sell-through data and redirected spend to the top 3 SKUs, which drive 38% of GMV.</p></details><details class="acc"><summary><span class="at">Savora CRM on Lovable</span><span class="pill2">12-item Backlog</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary><p>Built the Savora CRM without engineering support, from problem definition to a live prototype. Shipped to 3 stakeholder teams and turned UAT feedback into a 12-item backlog.</p></details>
+      </div>
+      <div class="panel" role="tabpanel" id="p-homelane" aria-labelledby="t-homelane" hidden>
+        <div class="phead">
+          <div><h3>HomeLane</h3><p class="role">Design Relationship Manager, Product &amp; CX · Interior Tech</p><p class="dates">Nov 2021 — Nov 2024 · Bengaluru</p><ul class="tags seg"><li>B2C</li><li>Manufacturing</li></ul></div>
+          <div class="logo-tile" aria-hidden="true">HL</div>
+        </div>
+        <p class="pintro">Interior tech at scale. I traced customer pain across sales, design and delivery, and fixed it with data.</p>
+        <details class="acc" open><summary><span class="at">Revenue Growth</span><span class="pill2">₹80–90L</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary><p>Contributed ₹80–90L in revenue growth by diagnosing CRM workflow gaps across sales, design and delivery.</p></details><details class="acc"><summary><span class="at">Funnel Conversion</span><span class="pill2">+23%</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary><p>Lifted funnel conversion by 23% after finding cognitive overload in requirement capture and simplifying onboarding.</p></details><details class="acc"><summary><span class="at">NPS Improvement</span><span class="pill2">NPS 5 → 9</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary><p>Drove NPS from 5 to 9 across managed accounts through data-backed handover and post-installation interventions.</p></details><details class="acc"><summary><span class="at">Customer Insight Reports</span><span class="pill2">3 Process Changes</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary><p>Built recurring customer insight reports that drove 3 process changes, lifting conversions 20% and referrals 5%.</p></details><details class="acc"><summary><span class="at">Company-wide NPS Rank</span><span class="pill2">100% NPS Scorer</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary><p>Ranked 100% NPS scorer company-wide and hit design production milestones of ₹1Cr and ₹1.5Cr.</p></details>
+      </div>
     </div>
     <div class="btns next"><a class="btn" href="#thinking"><i class="fa-solid fa-lightbulb"></i> Thinking I worked on</a></div>
   </section>
@@ -302,17 +374,37 @@ nav{justify-content:center}
       </article>
     </div>
   </section>
-  <section >
-    <div class="head"><b>Toolkit</b><h2>Skills I bring</h2></div>
-    <div class="grid two">
-      <div class="card reveal"><div class="icon"><i class="fa-solid fa-compass"></i></div><h3>Product</h3>
-        <ul class="tags"><li>Funnel &amp; growth ownership</li><li>PRDs</li><li>User stories</li><li>Acceptance criteria</li><li>Backlog prioritisation</li><li>Launches &amp; optimisation</li><li>GTM</li></ul></div>
-      <div class="card reveal"><div class="icon"><i class="fa-solid fa-pen-ruler"></i></div><h3>UI/UX</h3>
-        <ul class="tags"><li>User interviews</li><li>Usability testing</li><li>Journey mapping</li><li>Wireframing</li><li>Clickable prototypes</li><li>UX/UI principles</li></ul></div>
-      <div class="card reveal"><div class="icon"><i class="fa-solid fa-chart-pie"></i></div><h3>Analytics</h3>
-        <ul class="tags"><li>Funnel &amp; drop-off analysis</li><li>A/B testing</li><li>Conversion tracking</li><li>Cohort analysis</li><li>KPI tracking</li><li>NPS / CSAT</li></ul></div>
-      <div class="card reveal"><div class="icon"><i class="fa-solid fa-screwdriver-wrench"></i></div><h3>Tools</h3>
-        <ul class="tags"><li>Claude</li><li>Lovable</li><li>ChatGPT</li><li>Gemini</li><li>Excel / Sheets</li><li>Figma</li><li>Miro</li><li>Whimsical</li><li>Agile / Scrum</li></ul></div>
+  <section>
+    <div class="head"><h2>Skills</h2></div>
+    <ul class="skills reveal">
+      <li>Funnel &amp; growth ownership</li>
+      <li>PRDs, user stories &amp; acceptance criteria</li>
+      <li>Backlog prioritisation</li>
+      <li>Launches &amp; optimisation</li>
+      <li>Go-to-market (GTM)</li>
+      <li>User interviews</li>
+      <li>Usability testing</li>
+      <li>Journey mapping</li>
+      <li>Wireframing</li>
+      <li>Clickable prototypes</li>
+      <li>UX/UI principles</li>
+      <li>Funnel &amp; drop-off analysis</li>
+      <li>A/B testing &amp; experiments</li>
+      <li>Conversion tracking</li>
+      <li>Cohort analysis</li>
+      <li>KPI tracking</li>
+      <li>NPS / CSAT</li>
+    </ul>
+  </section>
+  <section>
+    <div class="head"><h2>Tools &amp; Stack</h2></div>
+    <div class="grid tools">
+      <div class="tgroup reveal"><h3>Strategy &amp; Planning</h3><div class="tiles"><div class="tile"><i class="fa-solid fa-note-sticky" aria-hidden="true"></i>Miro</div></div></div>
+      <div class="tgroup reveal"><h3>UX &amp; Design Thinking</h3><div class="tiles"><div class="tile"><i class="fa-brands fa-figma" aria-hidden="true"></i>Figma</div><div class="tile"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i>Whimsical</div></div></div>
+      <div class="tgroup reveal"><h3>Data &amp; Analytics</h3><div class="tiles"><div class="tile"><i class="fa-solid fa-table" aria-hidden="true"></i>Excel / Sheets</div></div></div>
+      <div class="tgroup reveal"><h3>Agile Delivery</h3><div class="tiles"><div class="tile"><i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i>Agile / Scrum</div></div></div>
+      <div class="tgroup reveal"><h3>Build &amp; Prototype</h3><div class="tiles"><div class="tile"><i class="fa-solid fa-heart" aria-hidden="true"></i>Lovable</div></div></div>
+      <div class="tgroup reveal"><h3>AI &amp; Productivity</h3><div class="tiles"><div class="tile"><i class="fa-solid fa-comments" aria-hidden="true"></i>ChatGPT</div><div class="tile"><i class="fa-solid fa-asterisk" aria-hidden="true"></i>Claude</div><div class="tile"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>Gemini</div></div></div>
     </div>
   </section>
   <section >
@@ -340,6 +432,13 @@ nav{justify-content:center}
       <article class="card reveal"><div class="icon"><i class="fa-solid fa-wallet"></i></div><h3>Learning fintech</h3><p>I want to understand how people build trust with money products, and where they hesitate.</p></article>
       <article class="card reveal"><div class="icon"><i class="fa-solid fa-vial"></i></div><h3>Sharper experiments</h3><p>I want to get better at forming a clear hypothesis, picking one success metric and knowing when to stop.</p></article>
       <article class="card reveal"><div class="icon"><i class="fa-solid fa-robot"></i></div><h3>Building with AI</h3><p>I want to keep using AI tools to move from a problem to a working prototype, then test it with users.</p></article>
+    </div>
+  </section>
+  <section>
+    <div class="head"><b>Notion</b><h2>Projects on Notion</h2></div>
+    <div class="grid two nlist">
+      <article class="card reveal ncard"><span class="num">1</span><div><h3>Savora Internal CRM</h3><p>The internal CRM I built for Savora, written up on Notion.</p><a class="more" href="https://app.notion.com/p/Savora-Internal-CRM-3ee26f94cc0f807d9a5fe0c7710d1a85" target="_blank" rel="noopener">Open on Notion <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div></article>
+      <article class="card reveal ncard"><span class="num">2</span><div><h3>Enhancing the Value for Ixigo Flight Reviews Through Personalised Travel Journey</h3><p>A product case study on Notion.</p><a class="more" href="https://app.notion.com/p/Enhancing-the-Value-for-Ixigo-Flight-Reviews-Through-Personalised-Travel-Journey-27126f94cc0f800895dff1fef92c24e9" target="_blank" rel="noopener">Open on Notion <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div></article>
     </div>
   </section>
   </div>
@@ -556,6 +655,25 @@ function saveLayout() {
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }
+
+// Company tabs
+const tabs = [...document.querySelectorAll('[role="tab"]')];
+function pickTab(t, focus) {
+  tabs.forEach(x => {
+    const on = x === t;
+    x.setAttribute("aria-selected", on);
+    x.tabIndex = on ? 0 : -1;
+    document.getElementById(x.getAttribute("aria-controls")).hidden = !on;
+  });
+  if (focus) t.focus();
+}
+tabs.forEach((t, i) => {
+  t.addEventListener("click", () => pickTab(t));
+  t.addEventListener("keydown", e => {
+    const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+    if (d) { e.preventDefault(); pickTab(tabs[(i + d + tabs.length) % tabs.length], true); }
+  });
+});
 
 // Time on page: counts only while this tab is on screen
 let seconds = 0;
